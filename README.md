@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hey, I'm Prakhar 👋
 
-<!--
-**pj4real/pj4real** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 CSE (Bioinformatics) @ VIT Vellore  
+🔐 Exploring Cybersecurity, AI/ML & Full-Stack Development  
+🤖 Building things with Arduino, React Native, Cloud & AI  
+🎨 A designer who discovered a love for engineering  
+🚀 ACM-VIT | Creating projects, communities, and experiences
 
-Here are some ideas to get you started:
+Currently:
+- Learning by building
+- Breaking things to understand them
+- Turning ideas into products
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+"Stay curious. Build often."

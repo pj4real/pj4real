@@ -1,6 +1,6 @@
 # Hey, I'm Prakhar 👋
 
-💻 CSE (Bioinformatics) @ VIT Vellore  
+💻 CSE @ VIT Vellore  
 🔐 Exploring Cybersecurity, AI/ML & Full-Stack Development  
 🤖 Building things with Arduino, React Native, Cloud & AI  
 🎨 A designer who discovered a love for engineering  
